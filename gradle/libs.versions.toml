@@ -22,7 +22,7 @@ google-java-format = "1.36.1"
 jspecify = "1.0.1"
 
 # Runtime — pk-auth-core
-webauthn4j = "0.32.0.RELEASE"
+webauthn4j = "0.32.1.RELEASE"
 nimbus-jose-jwt = "10.11"
 jackson = "3.3.0"
 jackson-annotations = "2.23"
@@ -38,7 +38,7 @@ jdbi = "3.55.0"
 flyway = "13.13.0"
 postgresql = "42.7.15"
 hikaricp = "7.1.0"
-aws-sdk = "2.59.11"
+aws-sdk = "2.60.0"
 testcontainers = "1.21.4"
 
 # Spring Boot adapter (Phase 8). Spring Boot 4 / Spring Security 7. Spring Boot 4 standardized
@@ -68,7 +68,7 @@ dropwizard = "5.0.2"
 
 # Dagger 2 wires the Dropwizard adapter at compile time. Brief §3 mandates Dagger over Guice/HK2;
 # ADR 0004 explains the rationale.
-dagger = "2.60.1"
+dagger = "2.61"
 
 # Jakarta inject standard annotations — used in @Inject sites in adapter code that don't want a
 # Dagger compile-time dependency in their public API.
