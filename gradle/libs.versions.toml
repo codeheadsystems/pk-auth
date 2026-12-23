@@ -17,28 +17,28 @@ java = "21"
 # on 8.x. The earlier 7.x pin (and its dependabot ignore) has been retired.
 spotless = "8.12.0"
 errorprone-plugin = "5.2.0"
-errorprone-core = "2.53.0"
+errorprone-core = "2.54.0"
 google-java-format = "1.36.1"
 jspecify = "1.0.1"
 
 # Runtime — pk-auth-core
 webauthn4j = "0.32.1.RELEASE"
 nimbus-jose-jwt = "10.11.1"
-jackson = "3.3.0"
+jackson = "3.3.1"
 jackson-annotations = "2.23"
 caffeine = "3.3.1"
-micrometer = "1.18.0"
+micrometer = "1.18.1"
 slf4j = "2.0.20"
 
 # Alt-flow modules
 argon2-jvm = "2.12"
 
 # Persistence
-jdbi = "3.55.0"
-flyway = "13.14.0"
+jdbi = "3.56.0"
+flyway = "13.15.0"
 postgresql = "42.7.15"
 hikaricp = "7.1.0"
-aws-sdk = "2.60.4"
+aws-sdk = "2.61.4"
 testcontainers = "1.21.4"
 
 # Spring Boot adapter (Phase 8). Spring Boot 4 / Spring Security 7. Spring Boot 4 standardized
@@ -46,8 +46,8 @@ testcontainers = "1.21.4"
 # previous Jackson 2 bridge module is gone, replaced by direct registration of the core's
 # `PkAuthObjectMappers.pkAuthModule()` as a Spring bean. Brief §6.10 originally specified
 # 3.5.x / 6.5.x; the upgrade landed as a deliberate framework refresh.
-spring-boot = "4.2.0"
-spring-security = "7.2.0"
+spring-boot = "4.2.1"
+spring-security = "7.2.1"
 # H2 in the demo so reviewers can run the spring-boot-demo without an external Postgres.
 # Confined to the demo's runtime; the starter does not pull it in.
 h2 = "2.5.252"
