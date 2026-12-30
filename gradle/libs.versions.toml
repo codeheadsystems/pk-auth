@@ -38,7 +38,7 @@ jdbi = "3.56.0"
 flyway = "13.15.0"
 postgresql = "42.7.15"
 hikaricp = "7.1.0"
-aws-sdk = "2.61.4"
+aws-sdk = "2.61.7"
 testcontainers = "1.21.4"
 
 # Spring Boot adapter (Phase 8). Spring Boot 4 / Spring Security 7. Spring Boot 4 standardized
@@ -50,7 +50,7 @@ spring-boot = "4.2.1"
 spring-security = "7.2.1"
 # H2 in the demo so reviewers can run the spring-boot-demo without an external Postgres.
 # Confined to the demo's runtime; the starter does not pull it in.
-h2 = "2.5.252"
+h2 = "2.6.260"
 
 # Micronaut adapter (Phase 10). Micronaut 4.x line per brief §6.12. 4.10.23 is the current
 # latest 4.x. We avoid Micronaut Security entirely — its `SecurityRule<R extends HttpRequest<?>>`
@@ -64,7 +64,7 @@ micronaut = "4.10.38"
 # Jetty 12 / Jersey 4 (EE 10); the adapter rides the parent's `dropwizard-jackson` which is still
 # Jackson 2 — `PkAuthJacksonBridge` continues to translate the wire types until a future
 # Dropwizard major moves to Jackson 3 (`tools.jackson.*`).
-dropwizard = "5.0.2"
+dropwizard = "5.0.3"
 
 # Dagger 2 wires the Dropwizard adapter at compile time. Brief §3 mandates Dagger over Guice/HK2;
 # ADR 0004 explains the rationale.
